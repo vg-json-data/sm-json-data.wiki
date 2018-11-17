@@ -9,7 +9,7 @@ It's almost always possible to go from a node to itself, but sometimes coming ou
 
 We can handle this by leaving out links from a node to itself in all normal cases where there are no requirements, and only define the link if it has special requirements
 
-# Undefined conventions
+# Inconsistencies
 ### Node types
 Cleanup.json has doors with the nodeType "exit", while the region files usually have "door". Which one do we want to settle on?
 
