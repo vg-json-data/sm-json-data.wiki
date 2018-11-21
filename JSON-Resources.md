@@ -2,6 +2,8 @@
 ## JSON Data
 - [JSON Parser Online](http://json.parser.online.fr/)
   - Validate JSON Syntax
+- [JSON Editor Online](https://jsoneditoronline.org/)
+  - Validate JSON Syntax and give context for errors
 - [JSON 2 Table](http://json2table.com/)
   - View JSON data in table format
 - [Online JSON Viewer](http://jsonviewer.stack.hu/)
