@@ -29,4 +29,7 @@ Adding basic techs would give the option to programs reading our model to make t
 * Crouch jumps
 * Down grabs
 
-Not that when adding a basic tech that is assumed across the logic, it is important to also add all other alternate requirements that are not in logic because using basic tech there made them redundant.
+Note that when adding a basic tech that is assumed across the logic, it is important to also add all other alternate requirements that are not in logic because using basic tech there made them redundant.
+
+### Handling requirements to see an item without being able to get it
+This has no value for actual logic, but would be very useful for a tracker type of program.
