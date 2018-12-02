@@ -19,6 +19,7 @@ Some things in a room are possible because of actions in another room, usually a
 * Gaining momentum and jumping through a door (e.g. invisible bridge or ice escape)
 * Gaining momentum and running through a door (to get a spark in the other room)
 * Charging a spark and bringing it through a door (with x time remaining)
+
 This information could be represented in the format in some way.
 
 Related to this, charging sparks might need a rework wgere we ditch the specific techs and instead just specify the number of tiles available to charge a spark. Options could then be used to know whether a spark should be expected by logic.
