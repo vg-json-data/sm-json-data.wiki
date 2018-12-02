@@ -22,7 +22,7 @@ Some things in a room are possible because of actions in another room, usually a
 
 This information could be represented in the format in some way.
 
-Related to this, charging sparks might need a rework wgere we ditch the specific techs and instead just specify the number of tiles available to charge a spark. Options could then be used to know whether a spark should be expected by logic.
+Related to this, charging sparks might need a rework where we ditch the specific techs and instead just specify the number of tiles available to charge a spark. Options could then be used to know whether a spark should be expected by logic.
 ### Add more basic techs to allow easier modes
 Adding basic techs would give the option to programs reading our model to make their project accessible to a wider range of players. Techs that could be added to the logic:
 * Easier wall jumps
