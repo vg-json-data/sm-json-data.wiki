@@ -1,4 +1,5 @@
 # Tasks to consider in later passes
+These are tasks we might want to do at some point. They are written down here to make sure we don't forget about them until we decide whether (and how) to do them.
 
 ### Junctions
 Reorganize the nodes and logic to use junctions, assuming the idea is deemed usable
