@@ -28,8 +28,14 @@ Adding basic techs would give the option to programs reading our model to make t
 * Easier wall jumps
 * Crouch jumps
 * Down grabs
+* MidAir morphing
 
 Note that when adding a basic tech that is assumed across the logic, it is important to also add all other alternate requirements that are not in logic because using basic tech there made them redundant.
 
 ### Handling requirements to see an item without being able to get it
 This has no value for actual logic, but would be very useful for a tracker type of program.
+
+### Defining the "Kill all enemies" format
+We currently have different ways of handling doors that require killing enemies in a room. Of note:
+ * Kill all enemies is probably incorrect. Some rooms have more enemies than you need to kill, so we should probably do something {"killEnemies": 4} instead.
+ * A json definition of enemies is being worked on. This includes immunities and weaknesses. If we can figure out a way to place enemies properly in the rooms (accounting for access), then we probably won't need to define the actual requirements to kill those enemies in the room - it can be defined directly on the enemy.
