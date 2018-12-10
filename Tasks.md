@@ -16,9 +16,11 @@ Notable concerns for health:
 For the logic to chain rooms together properly, our format should help it know where resources can be regained, making it possible to continue despite total needed resources being higher than the max.
 ### Handle out-of-room requirements
 Some things in a room are possible because of actions in another room, usually adjacent
-* Gaining momentum and jumping through a door (e.g. invisible bridge or ice escape)
+* Gaining momentum and jumping through a door (e.g. invisible bridge)
+* Being able to enter the room with a mockball of sufficient speed (e.g. ice escape)
 * Gaining momentum and running through a door (to get a spark in the other room)
 * Charging a spark and bringing it through a door (with x time remaining)
+* Shinesparking through a door transition
 
 This information could be represented in the format in some way.
 
